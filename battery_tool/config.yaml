@@ -1,0 +1,9 @@
+current_threshold: 100
+current_std_window: 60
+min_cycle_duration_seconds: 7200
+zero_gap_ratio_cc_max: 0.01
+zero_gap_ratio_oscillation_min: 0.05
+zero_gap_window_seconds: 60
+data_root: "模组一"
+output_root: "output"
+csv_export_cycles: [1, 50, 100, 150, 200]

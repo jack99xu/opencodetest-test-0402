@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: battery_tool
+Version: 0.1.0
+Summary: Battery data pipeline processing tool
+Requires-Python: >=3.10
+Requires-Dist: polars>=0.20.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: matplotlib>=3.8.0
+Requires-Dist: pyarrow>=14.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
